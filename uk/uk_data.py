@@ -159,7 +159,7 @@ POSTERS = [
 CAPTION_FOOTER = (
     "📍 For students across the UK: London, Birmingham, Manchester, Leeds & beyond\n"
     "📲 WhatsApp: +92 300 9508592\n"
-    "🌐 www.xpmtutors.com"
+    "🌐 www.xpmtutors.com/uk"
 )
 
 

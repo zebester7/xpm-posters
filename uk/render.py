@@ -62,7 +62,7 @@ li{{display:flex;align-items:center;font-size:31px;margin-bottom:22px}}
  <div class="l1">WHATSAPP US TO BOOK A CLASS</div>
  <div class="l2">+92 300 9508592</div>
  <div class="hr"></div>
- <div class="web"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B1F3A" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20"/></svg>www.xpmtutors.com</div>
+ <div class="web"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B1F3A" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20"/></svg>www.xpmtutors.com/uk</div>
 </div>
 </body></html>"""
 
