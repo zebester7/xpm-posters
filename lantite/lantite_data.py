@@ -314,7 +314,7 @@ assert len(POSTERS) == 60, len(POSTERS)
 
 CAPTION_FOOTER = (
     "💰 One-to-one LANTITE tutoring: A$550/month for 20 sessions, 1 hour each\n"
-    "👩‍🏫 Expert teachers · online · Australian time zones\n"
+    "🎓 Expert teachers · online · Australian time zones\n"
     "📍 For teaching students across Australia: Sydney, Melbourne, Brisbane, Perth, Adelaide, Canberra, Hobart & Darwin\n"
     "📲 WhatsApp: +92 300 9508592\n"
     "🌐 www.xpmtutors.com"
