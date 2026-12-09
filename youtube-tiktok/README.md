@@ -1,6 +1,6 @@
 # XPM Tutors – YouTube Shorts + TikTok queue
 
-`queue.csv` = every XPM Short to publish, 2 a day at 18:00 and 04:00 Pakistan time (PKT, UTC+5).
+`queue.csv` = every XPM Short to publish (YouTube + TikTok, both done from Zubair's Mac in Chrome), 2 a day at 18:00 and 04:00 Pakistan time (PKT, UTC+5).
 Columns: id, type, publish_at_pkt, publish_at_utc, youtube_title, youtube_description, youtube_tags (comma list),
 tiktok_caption, media_url, media_url_alt, youtube_done, tiktok_done.
 `posted.csv` = log, one line per platform: `id,youtube|tiktok,<UTC ISO>,ok <id/url>` or `error: ...`.
@@ -8,12 +8,21 @@ A row counts as done on a platform if queue.csv says `yes` OR posted.csv has an 
 
 Rows B1–B8 were uploaded to YouTube by hand on 9 Dec 2026 (youtube_done=yes). B1 is already scheduled on TikTok.
 
-## YouTube (cloud, via Windsor.ai connector `youtube`, action `upload_video`)
-- video_url = media_url (retry once with media_url_alt), title = youtube_title, description = youtube_description,
-  tags = youtube_tags split on ", ", category_id "27" (Education), made_for_kids false.
-- If publish_at_utc is more than 30 min in the future: privacy_status "private" + publish_at = publish_at_utc (YouTube schedules it).
-  Otherwise privacy_status "public".
-- Quota: stop after 6 uploads per run, or at the first quota error.
+## YouTube (needs Zubair's Mac: Claude in Chrome, YouTube Studio signed in to the XPM Tutors channel)
+Windsor.ai is NOT used (its plan allows 1 upload a day). Upload through YouTube Studio in Chrome.
+Channel check: the Studio URL must contain channel/UC8GzCucy5QEVBGRI8oyhVLw and the channel name must be "XPM Tutors".
+Never upload to the personal "Zubair Ahmad" channel (UC7F0xyF5QuBuaJ6CyNo4-Eg).
+1. Copy the video from this repo (path after `/xpm-posters/` in media_url) into the session's working folder (Chrome file_upload only accepts files there).
+2. Open https://studio.youtube.com/channel/UC8GzCucy5QEVBGRI8oyhVLw/videos/upload?d=ud ; `find` "hidden file-input in Upload videos dialog" → file_upload. Wait ~5 s.
+3. Title: click the title box (~x630,y263 at 1547-wide frame), cmd+a, type youtube_title. Description: click the description box (~x625,y500), type youtube_description.
+4. Run in javascript_tool (one call):
+   const d=document.querySelector('ytcp-uploads-dialog');d.querySelector('tp-yt-paper-radio-button[name="VIDEO_MADE_FOR_KIDS_NOT_MFK"]').click();d.querySelector('#toggle-button').click();await new Promise(r=>setTimeout(r,800));const ti=d.querySelector('#tags-container input, #text-input');ti.scrollIntoView({block:'center'});ti.focus();
+   then type youtube_tags followed by a trailing comma.
+5. Open the language menu with javascript (`d.querySelector('#language-input, ytcp-form-language-input')` → click its ytcp-dropdown-trigger), `find` "option exactly named English" → click it. Category is remembered as Education; check it says Education.
+6. javascript: click d.querySelector('#next-button') three times (1.5 s apart), then d.querySelector('#second-container-expand-button').click() (Schedule), then d.querySelector('#datepicker-trigger').click().
+7. Triple-click the date text box at the top of the calendar (~x478,y117), type e.g. "Dec 15, 2026", Enter. Click the time field (~x620,y445), `find` "option 6:00 PM" (or "option 4:00 AM"), scroll_to + click it. Zoom to confirm date/time; time zone is GMT+5 local.
+8. Click Schedule (~x1141,y709). The confirmation dialog shows the date/time and the shorts link (sometimes titled "Video published" – check the video is "Scheduled" in Content if unsure). Log the video id.
+Before uploading, check Content → Shorts for a video with the same title; if found, log ok without uploading again.
 
 ## TikTok (needs Zubair's Mac: Claude in Chrome, TikTok Studio signed in as XPM Tutors)
 TikTok schedules at most 10 days ahead. Only schedule rows whose publish_at is between now+30 min and now+9 days.
