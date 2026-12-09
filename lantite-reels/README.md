@@ -8,7 +8,7 @@ interruptions, rhythm, an unfinished item, timed payoff) → story (stakes, turn
 One reel a day to Instagram (XPM Tutors, as a Reel shared to feed) and the Facebook Page (XPM, as a Page video),
 at 17:07 Sydney time, 10–18 Dec 2026. L01 was posted manually on 9 Dec.
 
-- `schedule.csv` – id, date_au, time_sydney, title, caption, media_url (GitHub Pages), media_url_alt (raw GitHub)
+- `schedule.csv` – id, date_au, time_sydney, title, caption, media_url (raw GitHub), media_url_alt (GitHub Pages)
 - `posted.csv` – log: `id,platform,utc_time,result`
 - `scripts.py` / `render.py` – scripts and renderer (`python3 render.py L03` re-renders one reel)
 
