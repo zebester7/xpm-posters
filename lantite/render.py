@@ -82,7 +82,7 @@ SLOTS = [("A", "12:37"), ("B", "19:37")]  # Australia/Sydney
 
 
 def main():
-    start = date(2026, 12, 10)
+    start = date(2026, 12, 9)  # poster 01 = 9 Dec slot B (posted manually)
     rows = []
     with sync_playwright() as pw:
         br = pw.chromium.launch()
@@ -95,8 +95,8 @@ def main():
             if over > 1000:
                 print("OVERFLOW", nn, over)
             pg.screenshot(path=str(HERE / f"xpm-lantite-{nn}.jpg"), type="jpeg", quality=92)
-            slot, t = SLOTS[(i - 1) % 2]
-            rows.append({"n": nn, "date_au": (start + timedelta(days=(i - 1) // 2)).isoformat(),
+            slot, t = SLOTS[i % 2]
+            rows.append({"n": nn, "date_au": (start + timedelta(days=i // 2)).isoformat(),
                          "slot": slot, "time_sydney": t,
                          "title": p[2], "media_url": RAW + f"xpm-lantite-{nn}.jpg",
                          "media_url_alt": JSD + f"xpm-lantite-{nn}.jpg", "caption": caption(p)})
