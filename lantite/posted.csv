@@ -2,3 +2,6 @@ n,platform,utc_time,result
 01,instagram,2026-12-09T12:39:07Z,ok 18024872714734474
 01,facebook,2026-12-09T12:39:07Z,ok 937535929440088_122148557307198568
 01,linkedin,2026-12-09T12:39:07Z,ok https://www.linkedin.com/feed/update/urn:li:share:7536408987773263873/
+02,instagram,2026-12-10T01:39:17Z,ok 18134743252688014
+02,facebook,2026-12-10T01:39:17Z,ok 937535929440088_122148609723198568
+02,linkedin,2026-12-10T01:39:17Z,error: Could not find entity (2 attempts, raw + jsDelivr image)
