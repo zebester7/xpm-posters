@@ -5,3 +5,6 @@ n,platform,utc_time,result
 02,instagram,2026-12-10T01:39:17Z,ok 18134743252688014
 02,facebook,2026-12-10T01:39:17Z,ok 937535929440088_122148609723198568
 02,linkedin,2026-12-10T01:39:17Z,error: Could not find entity (2 attempts, raw + jsDelivr image)
+03,instagram,2026-12-10T08:39:20Z,ok 17982144630160762
+03,facebook,2026-12-10T08:39:20Z,ok 937535929440088_122148637929198568
+03,linkedin,2026-12-10T08:39:20Z,error: Could not find entity (2 attempts, raw + jsDelivr image; same emoji set as poster 01 which succeeded)
