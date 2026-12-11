@@ -8,3 +8,6 @@ n,platform,utc_time,result
 03,instagram,2026-12-10T08:39:20Z,ok 17982144630160762
 03,facebook,2026-12-10T08:39:20Z,ok 937535929440088_122148637929198568
 03,linkedin,2026-12-10T08:39:20Z,error: Could not find entity (2 attempts, raw + jsDelivr image; same emoji set as poster 01 which succeeded)
+04,instagram,2026-12-11T01:39:07Z,ok 18030272753744509
+04,facebook,2026-12-11T01:39:07Z,ok 937535929440088_122148722229198568
+04,linkedin,2026-12-11T01:39:07Z,ok https://www.linkedin.com/feed/update/urn:li:share:7536967755602845696/
