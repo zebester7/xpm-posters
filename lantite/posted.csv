@@ -17,3 +17,6 @@ n,platform,utc_time,result
 06,instagram,2026-12-12T01:38:59Z,ok 18491331592117857
 06,facebook,2026-12-12T01:38:59Z,ok 937535929440088_122148827169198568
 06,linkedin,2026-12-12T01:38:59Z,ok https://www.linkedin.com/feed/update/urn:li:share:7537330112791310336/
+07,instagram,2026-12-12T08:39:10Z,ok 18102219362534786
+07,facebook,2026-12-12T08:39:10Z,ok 937535929440088_122148851937198568
+07,linkedin,2026-12-12T08:39:10Z,error: Could not find entity (retried once; same emoji set as 01-06)
