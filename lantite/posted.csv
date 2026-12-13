@@ -23,3 +23,6 @@ n,platform,utc_time,result
 08,instagram,2026-12-13T01:38:55Z,ok 17910917274340800
 08,facebook,2026-12-13T01:38:55Z,ok 937535929440088_122148946269198568
 08,linkedin,2026-12-13T01:38:55Z,ok https://www.linkedin.com/feed/update/urn:li:share:7537692480155152384/ (2nd attempt, jsDelivr image)
+09,instagram,2026-12-13T08:39:23Z,ok 18010473740790819
+09,facebook,2026-12-13T08:39:23Z,ok 937535929440088_122148970689198568
+09,linkedin,2026-12-13T08:39:23Z,ok https://www.linkedin.com/feed/update/urn:li:share:7537798294702354433/
