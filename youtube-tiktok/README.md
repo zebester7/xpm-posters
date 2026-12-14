@@ -8,6 +8,14 @@ A row counts as done on a platform if queue.csv says `yes` OR posted.csv has an 
 
 Rows B1–B8 were uploaded to YouTube by hand on 9 Dec 2026 (youtube_done=yes). B1 is already scheduled on TikTok.
 
+## TikTok v2 (14 Dec 2026) – READ FIRST
+All 0-view TikTok posts were caused by bot-like bulk scheduling + long ad captions. On 14 Dec the 16 scheduled TikTok posts (rows 1–16)
+were deleted and re-uploaded ONE A DAY at 05:00 PKT (= 7 PM US Eastern) with short captions, per `tiktok-plan-v2.csv`
+(id,file,date,caption). Rows 1–16 on TikTok now follow that file ONLY; the queue.csv tiktok_caption/publish_at are no longer used for TikTok.
+TikTok rules from now on: max 1 post a day at 05:00 PKT; caption = one hook line + 4 hashtags; no phone number or link in captions (bio only);
+first frame must show the title (kit/ad videos: overlay the 1.2 s frame on the first 0.1 s before upload).
+Rows 12,13,14,16,5,10,15 (Dec 24–30) still need scheduling once they are within TikTok's 10-day window.
+
 ## YouTube (needs Zubair's Mac: Claude in Chrome, YouTube Studio signed in to the XPM Tutors channel)
 Windsor.ai is NOT used (its plan allows 1 upload a day). Upload through YouTube Studio in Chrome.
 Channel check: the Studio URL must contain channel/UC8GzCucy5QEVBGRI8oyhVLw and the channel name must be "XPM Tutors".
