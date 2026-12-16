@@ -359,3 +359,7 @@ D24-english,facebook,2026-12-16T12:47Z,skipped-late
 D25-post,facebook,2026-12-16T12:47Z,error: Zapier connector needs reconnect (not available in run)
 S24-tip,facebook,2026-12-16T12:47Z,skipped
 S24-fact,facebook,2026-12-16T12:47Z,skipped
+D25-post,facebook,2026-12-16T20:46Z,skipped-late
+D25-math,facebook,2026-12-16T20:46Z,error: Zapier connector needs reconnect (not available in run)
+S24-quiz,facebook,2026-12-16T20:46Z,skipped
+S24-why,facebook,2026-12-16T20:46Z,skipped
