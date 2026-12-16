@@ -351,3 +351,6 @@ D24-post,facebook,2026-12-15T20:47Z,skipped-late
 D24-math,facebook,2026-12-15T20:47Z,error: Zapier connector needs reconnect (not available in run)
 S23-quiz,facebook,2026-12-15T20:47Z,skipped
 S23-why,facebook,2026-12-15T20:47Z,skipped
+D24-math,facebook,2026-12-16T00:47Z,error: Zapier connector needs reconnect (not available in run)
+D24-english,facebook,2026-12-16T00:47Z,error: Zapier connector needs reconnect (not available in run)
+S23-answer,facebook,2026-12-16T00:47Z,skipped
