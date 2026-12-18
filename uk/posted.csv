@@ -23,3 +23,4 @@ n,platform,utc_time,result
 12,facebook,2026-12-15T18:49:37Z,error: Zapier MCP connector unreachable (502), not posted
 13,facebook,2026-12-16T18:38:01Z,error: Zapier connection needs reconnecting, not posted
 14,facebook,2026-12-17T18:37:54Z,error: Zapier connector needs reconnecting, not posted
+15,facebook,2026-12-18T18:37:56Z,error: Zapier connector needs reconnecting, not posted
