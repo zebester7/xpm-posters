@@ -24,3 +24,4 @@ n,platform,utc_time,result
 13,facebook,2026-12-16T18:38:01Z,error: Zapier connection needs reconnecting, not posted
 14,facebook,2026-12-17T18:37:54Z,error: Zapier connector needs reconnecting, not posted
 15,facebook,2026-12-18T18:37:56Z,error: Zapier connector needs reconnecting, not posted
+16,facebook,2026-12-19T18:38:03Z,error: Zapier connector needs reconnecting, not posted
