@@ -48,3 +48,5 @@ n,platform,utc_time,result
 19,linkedin,2026-12-18T08:37:49Z,error: Zapier connector needs reconnect in Claude (not loaded)
 20,facebook,2026-12-19T01:37:42Z,error: Zapier connector needs reconnect in Claude (not loaded)
 20,linkedin,2026-12-19T01:37:42Z,error: Zapier connector needs reconnect in Claude (not loaded)
+21,facebook,2026-12-19T08:37:43Z,error: Zapier connector needs reconnect in Claude (not loaded)
+21,linkedin,2026-12-19T08:37:43Z,error: Zapier connector needs reconnect in Claude (not loaded)
