@@ -14,7 +14,7 @@ were deleted and re-uploaded ONE A DAY at 05:00 PKT (= 7 PM US Eastern) with sho
 (id,file,date,caption). Rows 1–16 on TikTok now follow that file ONLY; the queue.csv tiktok_caption/publish_at are no longer used for TikTok.
 TikTok rules from now on: max 1 post a day at 05:00 PKT; caption = one hook line + 4 hashtags; no phone number or link in captions (bio only);
 first frame must show the title (kit/ad videos: overlay the 1.2 s frame on the first 0.1 s before upload).
-Rows 14,16,5,10,15 (Dec 26–30) still need scheduling once they are within TikTok's 10-day window.
+All v2 rows 1–16 are scheduled (last: row 15, Dec 30 05:00 PKT). Rows 17+ have no TikTok v2 plan yet (needs a plan file entry: 1/day at 05:00 PKT, short caption).
 
 ## YouTube (needs Zubair's Mac: Claude in Chrome, YouTube Studio signed in to the XPM Tutors channel)
 Windsor.ai is NOT used (its plan allows 1 upload a day). Upload through YouTube Studio in Chrome.
