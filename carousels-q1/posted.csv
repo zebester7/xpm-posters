@@ -2,3 +2,4 @@ id,platform,utc_time,result
 C02,facebook,2026-12-16T16:11:44Z,error: Zapier connector needs reconnect (not available in this run)
 C03,linkedin,2026-12-18T09:11:50Z,error: Zapier connector needs reconnect (not available in this run)
 C03,facebook,2026-12-18T16:11:39Z,error: Zapier connector needs reconnect (not available in this run)
+C04,facebook,2026-12-21T16:11:32Z,error: Zapier connector needs reconnect (not available in this run)
