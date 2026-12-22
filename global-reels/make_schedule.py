@@ -27,7 +27,7 @@ rows.sort(key=lambda x:x[0]); base="global-reels/%s.mp4"
 with open("schedule.csv","w",newline="") as f:
     w=csv.writer(f); w.writerow("id,market,time_utc,time_local,time_pkt,title,caption,media_url,media_url_alt".split(","))
     for t,r in rows:
-        p=base%r["id"]; w.writerow([r["id"],r["reg"],t.strftime("%Y-%m-%dT%H:%M:%SZ"),t.astimezone(Z(SLOT[r["reg"]][0])).strftime("%Y-%m-%d %H:%M"),t.astimezone(PKT).strftime("%Y-%m-%d %H:%M"),r["title"],cap(r),"https://zebester7.github.io/xpm-posters/"+p,"https://raw.githubusercontent.com/zebester7/xpm-posters/main/"+p])
+        p=base%r["id"]; w.writerow([r["id"],r["reg"],t.strftime("%Y-%m-%dT%H:%M:%SZ"),t.astimezone(Z(SLOT[r["reg"]][0])).strftime("%Y-%m-%d %H:%M"),t.astimezone(PKT).strftime("%Y-%m-%d %H:%M"),r["title"],cap(r),"https://raw.githubusercontent.com/zebester7/xpm-posters/main/"+p,"https://zebester7.github.io/xpm-posters/"+p])
 # YouTube rows (merged into youtube-tiktok/queue.csv)
 yt=[]
 for t,r in rows:
