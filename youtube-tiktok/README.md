@@ -56,4 +56,4 @@ If it lists any file, do not commit: unstage and fix it first.
 ## Titles and new reels (22 Dec 2026)
 - Titles are a claim or question that opens a curiosity gap ("+20% then −20% is NOT zero"). Never "SAT Math Tip: ..." or "... | Online SAT Prep with XPM Tutors"; no emoji or hashtag strings in titles.
 - Rows `GR-*` (files in ../global-reels) are the new-format reels: YouTube only, one a day at 23:00 PKT ("option 11:00 PM"). They are marked tiktok_done=yes on purpose, because TikTok follows tiktok-plan-v2.csv.
-- `retitle-plan.csv`: better titles for Shorts already uploaded and scheduled. Apply only when Zubair approves.
+- `retitle-plan.csv`: new titles for 48 Shorts already uploaded and scheduled. APPLIED on YouTube 22 Dec 2026 (approved by Zubair).
