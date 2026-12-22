@@ -46,3 +46,9 @@ TikTok schedules at most 10 days ahead. Only schedule rows whose publish_at is b
 7. `find` "Schedule submit button at bottom" → click. Then open https://www.tiktok.com/tiktokstudio/content and confirm the
    caption appears with the right "Dec N, H:00 AM/PM (GMT+5)" time. Log it.
 Never post a row twice: before uploading, check the Posts list for a caption starting with the same first sentence.
+
+## Repo safety (all tasks)
+
+On 14 Dec 2026 commit 13ba9ab was made from a partial checkout and deleted about 1,500 files, which stopped posts. Before every commit:
+stage only the files you changed by name (never `git add -A`, `git add .` or `git commit -a`), then run `git diff --cached --diff-filter=D --name-only`.
+If it lists any file, do not commit: unstage and fix it first.
