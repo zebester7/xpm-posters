@@ -20,7 +20,7 @@ def hero(k):
     if k=="cat": return svg(900,480,rr(60,10,780,460,36,W)+f"<path d='M140 60 V400 H790' stroke='{N}' stroke-width='10' fill='none'/><path d='M140 400 C230 220 380 150 780 145' stroke='{B}' stroke-width='16' fill='none'/>"+T(630,235,48,"no catalyst",B)+T(300,110,54,"+ catalyst?",O)+T(465,448,36,"time",N)+f"<text x='108' y='240' font-size='36' font-weight='800' font-family='Inter' text-anchor='middle' fill='{N}' transform='rotate(-90 108 240)'>product</text>")
     raise KeyError(k)
 V.hero=hero
-def D(id,theme,label,*a,**k): V.THEME[id]=theme; V.REG[id]=label; V.VOICE[id]=("af_heart","en-us") if id in("SAT","AP") else ("bf_emma","en-gb"); return R("DP-"+id,id,*a,**k)
+def D(id,theme,label,*a,**k): V.THEME[id]=theme; V.REG[id]=label; V.VOICE[id]=("af_heart","en-us"); return R("DP-"+id,id,*a,**k)
 REELS=[
 D("SAT","#0B3C8C","DIGITAL SAT · PRACTICE","SAT MATH","(x + 5)² is NOT x² + 25","(x + 5)² is *not x² + 25*","X plus five, all squared. If you wrote x squared plus twenty five, you just lost something.","square",
  "(x + 5)² = x² + bx + 25. What is b?","X plus five, squared, equals x squared, plus b x, plus twenty five. What's b? Lock it in.",["0","10","5"],0,1,"You squared each piece. The middle vanished.","Zero? That's what you're saying when you skip the middle term. And it's not zero.",

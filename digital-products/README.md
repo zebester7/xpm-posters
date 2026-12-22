@@ -12,3 +12,5 @@ Prices must match shared/plans.js in the website repo. If a price changes there,
 ## TikTok notes (22 Dec 2026)
 These videos promote XPM's own plans, so on each upload press Show more, turn on "Disclose post content" and tick "Your brand" (not "Branded content").
 Days 31 Dec to 6 Jan at 05:00 PKT are taken by this campaign: do not schedule other TikTok posts there.
+
+Voice: all videos use af_heart, the usual XPM voice (Zubair, 22 Dec 2026). Never a British voice.
