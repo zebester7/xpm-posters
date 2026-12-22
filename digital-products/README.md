@@ -8,3 +8,7 @@ Approved by Zubair on 22 Dec 2026: 8 posters (Facebook + LinkedIn) and 7 videos 
 - `data.py`, `render.py`: posters. `reels.py`: videos. `make_schedule.py`: captions and times.
 
 Prices must match shared/plans.js in the website repo. If a price changes there, change these before posting.
+
+## TikTok notes (22 Dec 2026)
+These videos promote XPM's own plans, so on each upload press Show more, turn on "Disclose post content" and tick "Your brand" (not "Branded content").
+Days 31 Dec to 6 Jan at 05:00 PKT are taken by this campaign: do not schedule other TikTok posts there.
