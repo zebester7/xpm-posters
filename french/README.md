@@ -5,7 +5,7 @@ Voice: Kokoro af_heart (the voice of the other XPM reels) at speed 1.0; French w
 
 - `schedule.csv`: one item a day, 23 Dec 2026 to 5 Jan 2027, 15:20 PKT: id, type, time_utc, time_pkt, platforms, title, caption, media_url, media_url_alt.
 - `posted.csv`: log for all platforms, `id,facebook|instagram|linkedin|google|youtube|tiktok,<UTC ISO>,ok <id>` or `error: <short message>`.
-- `youtube.csv`: 6 Shorts, 24-29 Dec 13:00 PKT. `tiktok.csv`: 1 a day at 05:00 PKT, 31 Dec to 5 Jan. Both through Chrome on Zubair's Mac ("Browser 2"), steps in ../youtube-tiktok/README.md.
+- `youtube.csv`: 6 Shorts, 24-29 Dec 13:00 PKT. `tiktok.csv`: 1 a day at 05:00 PKT, 7 to 12 Jan 2027 (digital-products has 31 Dec to 6 Jan; max 1 TikTok a day). Both through Chrome on Zubair's Mac ("Browser 2"), steps in ../youtube-tiktok/README.md.
 
 ## Runbook (scheduled task)
 1. Due = `time_utc` at or before now with no `ok` line for that id + platform. OLDEST due id only, every platform in its `platforms` column.
