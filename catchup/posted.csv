@@ -1,3 +1,5 @@
 id,platform,time_utc,result
 CAR-C04,facebook,2026-12-22T15:55:51Z,ok 937535929440088_122149993215198568
 CAR-C03,linkedin,2026-12-22T15:56:03Z,ok urn:li:share:7541169672205926402 (Zapier said "Could not find entity" but the post was live)
+CAR-C03,facebook,2026-12-22T20:23:43Z,ok 937535929440088_122150014407198568
+LI-2026-12-15-C,linkedin,2026-12-22T20:23:43Z,ok urn:li:share:7541237002810228736 (Zapier said "Could not find entity" but the post was live)
