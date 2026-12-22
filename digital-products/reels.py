@@ -16,16 +16,16 @@ def hero(k):
         th=lambda x,h,l:rr(x-34,30,68,330,34,W)+f"<circle cx='{x}' cy='390' r='66' fill='{W}'/><circle cx='{x}' cy='390' r='46' fill='{RR}'/>"+rr(x-15,370-h,30,h+20,15,RR)+T(x+150,220,84,l)
         return svg(900,470,th(130,110,"10 °C")+f"<path d='M425 200 H510' stroke='{Y}' stroke-width='14'/><path d='M500 168 L548 200 L500 232Z' fill='{Y}'/>"+th(610,220,"20 °C"))
     if k=="ball": return svg(900,480,f"<path d='M300 460 C330 60 570 60 600 460' stroke='{W}' stroke-width='10' stroke-dasharray='24 18' fill='none'/><circle cx='450' cy='150' r='62' fill='{O}'/><path d='M405 110 Q450 150 405 192 M495 110 Q450 150 495 192' stroke='{N}' stroke-width='7' fill='none'/>"+T(450,60,56,"v = 0",Y)+T(450,330,80,"a = ?")+f"<path d='M190 460 H710' stroke='{W}' stroke-width='10'/>")
-    if k=="salt":
-        g="".join(f"<circle cx='{270+c*90}' cy='{70+r*90}' r='{40 if (r+c)%2 else 30}' fill='{Y if (r+c)%2 else W}'/>"+T(270+c*90,86+r*90,46,"−" if (r+c)%2 else "+",N) for r in range(5) for c in range(5))
-        return svg(900,500,rr(205,5,490,490,36,"#3E2D66")+g)
+    if k=="square": return svg(900,430,rr(60,20,780,390,40,W)+T(450,185,140,"(x + 5)²",N)+T(450,345,110,"≠ x² + 25",RR))
+    if k=="cat": return svg(900,480,rr(60,10,780,460,36,W)+f"<path d='M140 60 V400 H790' stroke='{N}' stroke-width='10' fill='none'/><path d='M140 400 C230 220 380 150 780 145' stroke='{B}' stroke-width='16' fill='none'/>"+T(630,235,48,"no catalyst",B)+T(300,110,54,"+ catalyst?",O)+T(465,448,36,"time",N)+f"<text x='108' y='240' font-size='36' font-weight='800' font-family='Inter' text-anchor='middle' fill='{N}' transform='rotate(-90 108 240)'>product</text>")
+    raise KeyError(k)
 V.hero=hero
 def D(id,theme,label,*a,**k): V.THEME[id]=theme; V.REG[id]=label; V.VOICE[id]=("af_heart","en-us") if id in("SAT","AP") else ("bf_emma","en-gb"); return R("DP-"+id,id,*a,**k)
 REELS=[
-D("SAT","#0B3C8C","DIGITAL SAT · PRACTICE","SAT MATH","−3² is NOT 9","*−3²* is not 9","Negative three squared. If you said nine, the SAT just took a point from you.","neg",
- "What is −3² ?","Negative three squared, no parentheses. Which one is it? Lock it in.",["9","−9","6"],0,1,"You squared the minus sign too.","Nine? Then you squared the minus sign as well. Look again.",
- "The power touches *only the 3*","The exponent only touches the number right next to it.",[("−3² = −(3 × 3)","So square the three first."),("(−3)² = (−3)(−3) = 9","You only get nine with parentheses.")],
- "−9","Put parentheses around negatives","Negative nine. Plugging in a negative? Use parentheses. Every time.","negatives and exponents","#SATMath #Algebra"),
+D("SAT","#0B3C8C","DIGITAL SAT · PRACTICE","SAT MATH","(x + 5)² is NOT x² + 25","(x + 5)² is *not x² + 25*","X plus five, all squared. If you wrote x squared plus twenty five, you just lost something.","square",
+ "(x + 5)² = x² + bx + 25. What is b?","X plus five, squared, equals x squared, plus b x, plus twenty five. What's b? Lock it in.",["0","10","5"],0,1,"You squared each piece. The middle vanished.","Zero? That's what you're saying when you skip the middle term. And it's not zero.",
+ "Squared means *times itself*","Squared just means, multiply it by itself.",[("(x + 5)(x + 5)","So write it out twice."),("5x + 5x = 10x","Five x, and another five x. There's your missing piece.")],
+ "b = 10","Double the product: 2 · x · 5","Ten. Whenever you square a sum, there's a middle term.","squaring a binomial","#SATMath #Algebra"),
 D("IGCSE","#0B5A75","IGCSE · PRACTICE","IGCSE PHYSICS","20 °C is NOT twice as hot as 10 °C","20 °C is not *twice* 10 °C","Twenty degrees is not twice as hot as ten degrees. And that mistake costs real marks.","temp",
  "A gas goes from 10 °C to 20 °C at constant volume. Its pressure…","A sealed gas goes from ten to twenty degrees Celsius. What happens to its pressure?",["doubles","rises about 3.5%","stays the same"],0,1,"Celsius doesn't start at zero energy.","Doubles? That only works if your scale starts at absolute zero. Celsius doesn't.",
  "Change it to *kelvin*","So before anything else, change to kelvin.",[("10 °C = 283 K","Ten degrees is two hundred and eighty three."),("20 °C = 293 K","Twenty is two hundred and ninety three."),("293 ÷ 283 = 1.035","Divide them. It barely moves.")],
@@ -42,10 +42,10 @@ D("AL","#0B3C8C","A LEVEL · PRACTICE","A LEVEL PHYSICS","At the top of a throw,
  "A ball is at the top of its flight. Its acceleration is…","Ignore air resistance. At the very top, what is the ball's acceleration?",["zero","9.81 m/s² down","9.81 m/s² up"],0,1,"Velocity is zero. Acceleration isn't.","Zero is its velocity. You've mixed up two different things.",
  "What force *is still there?*","Ask yourself. Did gravity switch off?",[("Only force: its weight, down","No. Weight is still pulling it down."),("a = F ÷ m = mg ÷ m = g","So the acceleration is still g.")],
  "9.81 m/s²","Downwards, the whole way","Nine point eight one, downwards, for the whole flight.","projectiles and free fall","#ALevelPhysics #Mechanics"),
-D("AQA","#0B6B53","AQA · GCSE & A LEVEL","GCSE CHEMISTRY","Salt is full of ions. So why won't it conduct?","Full of ions. *Won't conduct.*","Salt is packed with charged ions. Yet a solid lump of it won't conduct electricity. Why?","salt",
- "Does SOLID salt conduct electricity?","So, does solid salt conduct? And what's the reason?",["Yes, it has ions","No, ions can't move","No, it has no ions"],0,1,"Having ions isn't enough.","Yes? It does have ions. But having charge isn't enough.",
- "Charge has to *move*","To conduct, those charges have to move.",[("Solid: ions locked in a lattice","In the solid, every ion is locked in place."),("Molten or dissolved: ions are free","Melt it, or dissolve it, and the ions are free to move.")],
- "No","The ions can't move","No, because the ions can't move. Write that word, move. That's your mark.","conductivity of ionic compounds","#GCSEChemistry #IonicBonding"),
+D("AQA","#0B6B53","AQA · GCSE & A LEVEL","GCSE CHEMISTRY","A catalyst does NOT give you more product","A catalyst won't give you *more product*","Add a catalyst, and the reaction flies. But you don't get any more product. So what are you paying for?","cat",
+ "Same reactants, plus a catalyst. The amount of product…","Same reactants, one catalyst added. What happens to the amount of product you end up with?",["goes up","stays the same","goes down"],0,1,"Faster isn't more.","Goes up? That mixes up faster with more. They're not the same thing.",
+ "What sets the *amount?*","So what decides how much you make?",[("Amount: how much reactant you start with","Only how much reactant you started with."),("Catalyst: lower activation energy","The catalyst just gives it an easier route, with a lower activation energy.")],
+ "Same","Same amount, reached sooner","The same amount. You just get there sooner.","catalysts and rate of reaction","#GCSEChemistry #Catalysts"),
 D("IB","#5B2A86","IB DIPLOMA & MYP","IB MATHS","log 2 + log 5 is NOT log 7","log\u00a02\u00a0+\u00a0log\u00a05 *isn't log\u00a07*","Log two plus log five. It looks like log seven. It's something much nicer.","log",
  "log₁₀ 2 + log₁₀ 5 = ?","Log two, plus log five, both base ten. What's the answer?",["log 7","1","10"],0,1,"Adding logs never adds the numbers.","Log seven? Adding logs does not add the numbers inside.",
  "Adding logs *multiplies*","Here's the rule. When you add logs, you multiply the insides.",[("log (2 × 5)","Two times five."),("log₁₀ 10","That's log ten, base ten.")],
