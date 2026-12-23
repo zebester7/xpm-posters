@@ -62,3 +62,5 @@ n,platform,utc_time,result
 26,linkedin,2026-12-22T01:38:02Z,ok https://www.linkedin.com/feed/update/urn:li:share:7540953746290208768/
 27,facebook,2026-12-22T08:38:37Z,ok 937535929440088_122149958169198568
 27,linkedin,2026-12-22T08:38:37Z,error: Could not find entity (no unusual emoji); retry via jsDelivr alt failed (package >50MB)
+28,facebook,2026-12-23T01:38:17Z,ok 937535929440088_122150035107198568
+28,linkedin,2026-12-23T01:38:17Z,ok https://www.linkedin.com/feed/update/urn:li:share:7541316202384551937/
