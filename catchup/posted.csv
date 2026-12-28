@@ -49,3 +49,6 @@ DS-015-S008,facebook,2026-12-28T06:24:46Z,ok 1718581933270176
 LANTITE-19,linkedin,2026-12-28T06:24:46Z,ok urn:li:share:7543199926248161280 (Zapier said "Could not find entity" but the post was live after about a minute)
 UAE-44,facebook,2026-12-28T11:24:24Z,ok 122150598069198568
 LI-2026-12-18-A,linkedin,2026-12-28T11:24:24Z,ok urn:li:share:7543275375930544128 (Zapier said "Could not find entity" but the post was live)
+LANTITE-20,facebook,2026-12-28T20:26:31Z,ok 937535929440088_122150639727198568
+LI-2026-12-18-B,linkedin,2026-12-28T20:26:31Z,ok urn:li:share:7543411363990171648 (Zapier said "Could not find entity" but the post was live after about two minutes)
+UK-11,facebook,2026-12-28T20:26:31Z,skip: already live since 2026-12-14 (937535929440088_122149140957198568); fell outside the latest 100 posts
