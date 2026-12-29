@@ -1,4 +1,10 @@
-# XPM Tutors - Instagram queue (Pakistan O/A Level reels, 2 a day)
+# XPM Tutors - Instagram queue (Pakistan O/A Level reels)
+
+## RULE FROM 29 DEC 2026 (Zubair approved): ONE reel a day only
+Instagram now gets ONE reel a day, at the 23:13 PKT run only. At the 19:13 PKT run, skip Part B (Instagram) entirely and post nothing to Instagram; write no line to posted.csv. Facebook (Part A) is unchanged.
+Reason: the account had 315 posts and 13 followers; posting about 6 a day to 7 different audiences stopped Instagram from finding an audience. Instagram is now only for Pakistan O/A Level content.
+If `../reels-v3/queue.csv` exists, post its first row that has no `ok` line in `../reels-v3/posted.csv` INSTEAD of this queue (same container flow, log to ../reels-v3/posted.csv).
+
 
 Set up 22 Dec 2026. Instagram gets 2 reels a day (19:13 and 23:13 PKT) for Pakistan O Level / A Level students, separate from the Facebook queue.
 Used by the scheduled task "XPM Facebook + Instagram - 2 posts/day (master queue, PKT)".
