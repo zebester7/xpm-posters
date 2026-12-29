@@ -88,3 +88,5 @@ n,platform,utc_time,result
 39,linkedin,2026-12-28T08:38:31Z,ok https://www.linkedin.com/feed/update/urn:li:share:7543233769844166657/ (Zapier said "Could not find entity"; live check confirmed)
 40,facebook,2026-12-29T01:38:04Z,ok 937535929440088_122150666019198568
 40,linkedin,2026-12-29T01:38:04Z,ok https://www.linkedin.com/feed/update/urn:li:share:7543490470975553536/
+41,facebook,2026-12-29T08:38:45Z,ok 937535929440088_122150698449198568
+41,linkedin,2026-12-29T08:38:45Z,ok https://www.linkedin.com/feed/update/urn:li:share:7543596217591656449/ (Zapier said "Could not find entity"; live check confirmed)
