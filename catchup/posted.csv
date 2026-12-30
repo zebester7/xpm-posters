@@ -71,3 +71,6 @@ UK-16,facebook,2026-12-29T20:24:46Z,skip: already live since 2026-12-22 (9375359
 UK-17,facebook,2026-12-29T20:24:46Z,skip: already live since 2026-12-22 (937535929440088_122150005329198568); fell outside the latest 100 posts
 UAE-46,facebook,2026-12-29T20:24:46Z,skip: already live since 2026-12-22 (937535929440088_122150004651198568); fell outside the latest 100 posts
 UK-19,facebook,2026-12-29T20:24:46Z,skip: already live since 2026-12-22 (937535929440088_122150006955198568); fell outside the latest 100 posts
+DS-016-E008,facebook,2026-12-30T03:25:02Z,ok 937535929440088_122150795121198568
+LANTITE-28,facebook,2026-12-30T03:25:02Z,skip: already live since 2026-12-23 (937535929440088_122150035107198568); fell outside the latest 100 posts
+LI-2026-12-19-A,linkedin,2026-12-30T03:25:02Z,ok urn:li:share:7543879490423123968 (Zapier said "Could not find entity" but the post was live)
