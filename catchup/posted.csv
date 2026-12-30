@@ -79,3 +79,13 @@ LI-2026-12-19-B,linkedin,2026-12-30T06:23:48Z,ok urn:li:share:754392475580085452
 LANTITE-24,facebook,2026-12-30T11:23:33Z,ok 937535929440088_122150824779198568
 LI-2026-12-20-C,linkedin,2026-12-30T11:23:33Z,ok urn:li:share:7544000195643183104
 LANTITE-29,facebook,2026-12-30T11:23:33Z,skip: already live since 2026-12-23 (937535929440088_122150065095198568); fell outside the latest 100 posts
+LANTITE-25,facebook,2026-12-30T20:25:36Z,ok 937535929440088_122150876037198568
+LANTITE-22,linkedin,2026-12-30T20:25:36Z,ok urn:li:share:7544136309485748225 (Zapier said "Could not find entity" but the post was live)
+REEL-C12,facebook,2026-12-30T20:25:36Z,skip: already live since 2026-12-23 (937535929440088_122150093889198568); fell outside the latest 100 posts
+CAR-C05,facebook,2026-12-30T20:25:36Z,skip: already live since 2026-12-23 (937535929440088_122150104299198568); fell outside the latest 100 posts
+D19-post,facebook,2026-12-30T20:25:36Z,skip: already live since 2026-12-23 (937535929440088_122150114697198568); fell outside the latest 100 posts
+UK-20,facebook,2026-12-30T20:25:36Z,skip: already live since 2026-12-23 (937535929440088_122150116683198568); fell outside the latest 100 posts
+LANTITE-12,linkedin,2026-12-30T20:25:36Z,skip: already live since 2026-12-15 (urn:li:share:7538417302351020032); fell outside the latest 100 posts
+LANTITE-13,linkedin,2026-12-30T20:25:36Z,skip: already live since 2026-12-15 (urn:li:share:7538522819496710144); fell outside the latest 100 posts
+LANTITE-26,linkedin,2026-12-30T20:25:36Z,skip: already live since 2026-12-22 (urn:li:share:7540953746290208768); fell outside the latest 100 posts
+LANTITE-27,linkedin,2026-12-30T20:25:36Z,skip: already live since 2026-12-22 (urn:li:share:7541059506668040193); fell outside the latest 100 posts
