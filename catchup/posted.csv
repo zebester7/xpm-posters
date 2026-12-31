@@ -98,3 +98,6 @@ LANTITE-23,linkedin,2026-12-31T06:23:59Z,ok urn:li:share:7544287107692019713 (Za
 LANTITE-31,facebook,2026-12-31T06:23:59Z,skip: already live since 2026-12-24 (937535929440088_122150176635198568); fell outside the latest 100 posts
 LANTITE-28,linkedin,2026-12-31T06:23:59Z,skip: already live since 2026-12-23 (urn:li:share:7541316202384551937); fell outside the latest 100 posts
 LI-2026-12-23-C,linkedin,2026-12-31T06:23:59Z,skip: already live since 2026-12-22 (urn:li:share:7541244059927867392); fell outside the latest 100 posts
+LI-2026-12-20-A,linkedin,2026-12-31T11:23:22Z,ok urn:li:share:7544362532363218944
+DS-018-E009,facebook,2026-12-31T11:23:22Z,skip: already live since 2026-12-24 (937535929440088_122150197047198568); fell outside the latest 100 posts
+LI-2026-12-23-D,linkedin,2026-12-31T11:23:22Z,skip: already live since 2026-12-23 (urn:li:share:7541364748735647744); fell outside the latest 100 posts
