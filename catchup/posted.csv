@@ -101,3 +101,15 @@ LI-2026-12-23-C,linkedin,2026-12-31T06:23:59Z,skip: already live since 2026-12-2
 LI-2026-12-20-A,linkedin,2026-12-31T11:23:22Z,ok urn:li:share:7544362532363218944
 DS-018-E009,facebook,2026-12-31T11:23:22Z,skip: already live since 2026-12-24 (937535929440088_122150197047198568); fell outside the latest 100 posts
 LI-2026-12-23-D,linkedin,2026-12-31T11:23:22Z,skip: already live since 2026-12-23 (urn:li:share:7541364748735647744); fell outside the latest 100 posts
+LI-2026-12-20-B,linkedin,2026-12-31T20:25:15Z,ok urn:li:share:7544498554669809664 (Zapier said "Could not find entity"; live check confirmed)
+UAE-47,facebook,2026-12-31T20:25:15Z,skip: already live since 2026-12-24 (937535929440088_122150216331198568); fell outside the latest 100 posts
+UK-21,facebook,2026-12-31T20:25:15Z,skip: already live since 2026-12-24 (937535929440088_122150221473198568); fell outside the latest 100 posts
+LANTITE-32,facebook,2026-12-31T20:25:15Z,skip: already live since 2026-12-25 (937535929440088_122150248167198568); fell outside the latest 100 posts
+LANTITE-33,facebook,2026-12-31T20:25:15Z,skip: already live since 2026-12-25 (937535929440088_122150277843198568); fell outside the latest 100 posts
+REEL-P12,facebook,2026-12-31T20:25:15Z,skip: already live since 2026-12-25 (937535929440088_122150302569198568); fell outside the latest 100 posts
+CAR-C06,facebook,2026-12-31T20:25:15Z,skip: already live since 2026-12-25 (937535929440088_122150315397198568); fell outside the latest 100 posts
+D20-post,facebook,2026-12-31T20:25:15Z,skip: already live since 2026-12-25 (937535929440088_122150328327198568); fell outside the latest 100 posts
+UK-22,facebook,2026-12-31T20:25:15Z,skip: already live since 2026-12-25 (937535929440088_122150333157198568); fell outside the latest 100 posts
+LANTITE-29,linkedin,2026-12-31T20:25:15Z,skip: already live since 2026-12-23 (urn:li:share:7541421869883863041); fell outside the latest 100 posts
+LI-2026-12-23-A,linkedin,2026-12-31T20:25:15Z,skip: already live since 2026-12-23 (urn:li:share:7541485257414324224); fell outside the latest 100 posts
+LI-2026-12-23-B,linkedin,2026-12-31T20:25:15Z,skip: already live since 2026-12-23 (urn:li:share:7541545866550120449); fell outside the latest 100 posts
