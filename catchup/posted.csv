@@ -89,3 +89,7 @@ LANTITE-12,linkedin,2026-12-30T20:25:36Z,skip: already live since 2026-12-15 (ur
 LANTITE-13,linkedin,2026-12-30T20:25:36Z,skip: already live since 2026-12-15 (urn:li:share:7538522819496710144); fell outside the latest 100 posts
 LANTITE-26,linkedin,2026-12-30T20:25:36Z,skip: already live since 2026-12-22 (urn:li:share:7540953746290208768); fell outside the latest 100 posts
 LANTITE-27,linkedin,2026-12-30T20:25:36Z,skip: already live since 2026-12-22 (urn:li:share:7541059506668040193); fell outside the latest 100 posts
+REEL-M11,facebook,2026-12-31T03:24:45Z,ok 937535929440088_122150906427198568
+LI-2026-12-20-D,linkedin,2026-12-31T03:24:45Z,ok urn:li:share:7544241793861771264 (Zapier said "Could not find entity"; live check confirmed)
+LANTITE-30,facebook,2026-12-31T03:24:45Z,skip: already live since 2026-12-24 (937535929440088_122150147841198568); fell outside the latest 100 posts
+LI-2026-12-22-B,linkedin,2026-12-31T03:24:45Z,skip: already live since 2026-12-22 (urn:li:share:7541183884374204416); fell outside the latest 100 posts
